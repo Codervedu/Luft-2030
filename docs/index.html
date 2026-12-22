@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luft 2030</title>
+<meta name="description" content="Which German air quality stations would break the EU's 2030 limits, and how well can we forecast tomorrow's air?">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='13' fill='white' stroke='%23c5161d' stroke-width='6'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <div class="pitch">
+    <h1>Luft 2030</h1>
+    <p class="lead">Germany’s air meets every annual EU limit today. In 2030 the limits drop. Press a sign to see which stations are not ready.</p>
+    <div class="signs" role="group" aria-label="Which limit to apply">
+      <button class="sign" data-rule="now" aria-pressed="true"><span class="disc" id="sign-now">40</span><span>Limit today</span></button>
+      <button class="sign" data-rule="future" aria-pressed="false"><span class="disc" id="sign-future">20</span><span>Limit from 2030</span></button>
+    </div>
+    <div class="choices" id="map-pollutant" role="group" aria-label="Pollutant"></div>
+    <p class="tally" id="tally" aria-live="polite"></p>
+    <ul class="key" id="key"></ul>
+    <p class="picked" id="picked" aria-live="polite"></p>
+  </div>
+  <figure class="map"><svg id="map" role="img" aria-label="Map of German air quality stations"></svg></figure>
+</header>
+
+<details class="all">
+  <summary>See every station in a table</summary>
+  <label>Find a station or state <input id="search" type="search" autocomplete="off"></label>
+  <div class="scroll"><table id="stations"><thead><tr><th>Station</th><th>State</th><th>2025 average, µg/m³</th><th>Days above the 2030 daily limit</th><th>Against 2030</th></tr></thead><tbody></tbody></table></div>
+</details>
+
+<main>
+<section aria-labelledby="h-tomorrow">
+  <h2 id="h-tomorrow">Forecast tomorrow, then check</h2>
+  <p>Pick a day in <span id="year">2026</span>. You see what the model said at 8 pm the evening before, using only what was known by then. Then reveal what the station measured.</p>
+  <div class="controls">
+    <label>Station <select id="station"></select></label>
+    <div class="choices" id="day-pollutant" role="group" aria-label="Pollutant"></div>
+    <label id="model-label">Forecaster <select id="model"></select></label>
+  </div>
+  <div class="daybar">
+    <button id="previous" aria-label="Previous day">Earlier</button>
+    <input id="day" type="range" min="0" value="0" aria-label="Day">
+    <button id="next" aria-label="Next day">Later</button>
+    <button id="worst">Dirtiest day</button>
+  </div>
+  <div class="forecast">
+    <div class="plot"><h3 id="day-title"></h3><svg id="chart" role="img" aria-label="Hourly forecast"></svg><div id="tip" hidden></div>
+      <ul class="key" id="chart-key"></ul></div>
+    <div class="reading" aria-live="polite">
+      <button id="reveal" aria-pressed="false">Show what was measured</button>
+      <dl id="numbers"></dl>
+      <p id="judgement"></p>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="h-score">
+  <h2 id="h-score">How good are the forecasts?</h2>
+  <p id="score-intro"></p>
+  <div class="choices" id="score-pollutant" role="group" aria-label="Pollutant"></div>
+  <div class="scroll"><table class="score" id="scores"></table></div>
+  <p id="score-note"></p>
+</section>
+
+<section aria-labelledby="h-care">
+  <h2 id="h-care">Read this before quoting a number</h2>
+  <ul class="notes">
+    <li>This is not an official assessment. The readings are the live ones, not the final checked ones.</li>
+    <li>Live PM2.5 readings run high. At 27 Bavarian stations they were 1.9 µg/m³ above the final official averages, on average. That is why many PM2.5 stations are marked too close to call.</li>
+    <li>The forecasts replay the past. The open archive runs about a month behind, so this page cannot tell you about tomorrow.</li>
+    <li>2025 had unusually dirty weather in February and March. One year is not a trend.</li>
+  </ul>
+  <p>Readings: German federal and state measuring networks, via the <a href="https://openaq.org">OpenAQ</a> archive. Weather: NOAA GFS forecasts. Map outline: Natural Earth. Code and method: see the README in the repository.</p>
+</section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

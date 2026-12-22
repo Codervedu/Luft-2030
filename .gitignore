@@ -1,0 +1,5 @@
+__pycache__/
+.pytest_cache/
+data/raw/
+results/forecasts_2025.parquet
+.DS_Store

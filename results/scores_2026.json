@@ -1,0 +1,1426 @@
+{
+ "hours": 155814,
+ "first": "2026-01-01",
+ "last": "2026-11-22",
+ "overall": {
+  "chronos": {
+   "error": 6.491099834442139,
+   "pinball": 2.0785000324249268,
+   "inside": 0.7984,
+   "inside_adjusted": 0.7963,
+   "width": 20.5732
+  },
+  "chronos_weather": {
+   "error": 5.740300178527832,
+   "pinball": 1.8539999723434448,
+   "inside": 0.8126,
+   "inside_adjusted": 0.7989,
+   "width": 18.3983
+  },
+  "trees": {
+   "error": 6.526700019836426,
+   "pinball": 2.1103999614715576,
+   "inside": 0.7253,
+   "inside_adjusted": 0.7961,
+   "width": 20.0286
+  },
+  "trees_weather": {
+   "error": 5.376299858093262,
+   "pinball": 1.770799994468689,
+   "inside": 0.7278,
+   "inside_adjusted": 0.8028,
+   "width": 17.0502
+  },
+  "typical_week": {
+   "error": 8.200300216674805,
+   "pinball": null,
+   "inside": null,
+   "inside_adjusted": null,
+   "width": null
+  },
+  "yesterday": {
+   "error": 8.60159969329834,
+   "pinball": null,
+   "inside": null,
+   "inside_adjusted": null,
+   "width": null
+  }
+ },
+ "pollutant": {
+  "no2": {
+   "chronos": {
+    "error": 8.25510025024414,
+    "pinball": 2.5980000495910645,
+    "inside": 0.8044,
+    "inside_adjusted": 0.8018,
+    "width": 26.9688
+   },
+   "chronos_weather": {
+    "error": 6.9721999168396,
+    "pinball": 2.222399950027466,
+    "inside": 0.8346,
+    "inside_adjusted": 0.8013,
+    "width": 23.2481
+   },
+   "trees": {
+    "error": 8.104399681091309,
+    "pinball": 2.5608999729156494,
+    "inside": 0.7403,
+    "inside_adjusted": 0.7973,
+    "width": 25.637
+   },
+   "trees_weather": {
+    "error": 6.2835001945495605,
+    "pinball": 2.0123000144958496,
+    "inside": 0.7564,
+    "inside_adjusted": 0.8045,
+    "width": 20.9338
+   },
+   "typical_week": {
+    "error": 9.455599784851074,
+    "pinball": null,
+    "inside": null,
+    "inside_adjusted": null,
+    "width": null
+   },
+   "yesterday": {
+    "error": 10.827799797058105,
+    "pinball": null,
+    "inside": null,
+    "inside_adjusted": null,
+    "width": null
+   }
+  },
+  "pm10": {
+   "chronos": {
+    "error": 6.857100009918213,
+    "pinball": 2.233599901199341,
+    "inside": 0.797,
+    "inside_adjusted": 0.7926,
+    "width": 21.2277
+   },
+   "chronos_weather": {
+    "error": 6.270999908447266,
+    "pinball": 2.047100067138672,
+    "inside": 0.8039,
+    "inside_adjusted": 0.7963,
+    "width": 19.4661
+   },
+   "trees": {
+    "error": 6.969099998474121,
+    "pinball": 2.301300048828125,
+    "inside": 0.7199,
+    "inside_adjusted": 0.7953,
+    "width": 20.8355
+   },
+   "trees_weather": {
+    "error": 6.045599937438965,
+    "pinball": 2.0299999713897705,
+    "inside": 0.7186,
+    "inside_adjusted": 0.8011,
+    "width": 18.349
+   },
+   "typical_week": {
+    "error": 9.156999588012695,
+    "pinball": null,
+    "inside": null,
+    "inside_adjusted": null,
+    "width": null
+   },
+   "yesterday": {
+    "error": 9.197699546813965,
+    "pinball": null,
+    "inside": null,
+    "inside_adjusted": null,
+    "width": null
+   }
+  },
+  "pm25": {
+   "chronos": {
+    "error": 4.093100070953369,
+    "pinball": 1.31850004196167,
+    "inside": 0.7932,
+    "inside_adjusted": 0.7944,
+    "width": 12.6412
+   },
+   "chronos_weather": {
+    "error": 3.753999948501587,
+    "pinball": 1.2209999561309814,
+    "inside": 0.7978,
+    "inside_adjusted": 0.7991,
+    "width": 11.7357
+   },
+   "trees": {
+    "error": 4.251800060272217,
+    "pinball": 1.3875000476837158,
+    "inside": 0.7145,
+    "inside_adjusted": 0.7957,
+    "width": 12.8088
+   },
+   "trees_weather": {
+    "error": 3.5980000495910645,
+    "pinball": 1.2056000232696533,
+    "inside": 0.7061,
+    "inside_adjusted": 0.8027,
+    "width": 11.2123
+   },
+   "typical_week": {
+    "error": 5.705100059509277,
+    "pinball": null,
+    "inside": null,
+    "inside_adjusted": null,
+    "width": null
+   },
+   "yesterday": {
+    "error": 5.423299789428711,
+    "pinball": null,
+    "inside": null,
+    "inside_adjusted": null,
+    "width": null
+   }
+  }
+ },
+ "station": [
+  {
+   "station": 3060,
+   "pollutant": "no2",
+   "model": "chronos",
+   "error": 10.1403
+  },
+  {
+   "station": 3060,
+   "pollutant": "no2",
+   "model": "chronos_weather",
+   "error": 7.6901
+  },
+  {
+   "station": 3060,
+   "pollutant": "no2",
+   "model": "trees",
+   "error": 9.7301
+  },
+  {
+   "station": 3060,
+   "pollutant": "no2",
+   "model": "trees_weather",
+   "error": 7.1679
+  },
+  {
+   "station": 3060,
+   "pollutant": "no2",
+   "model": "typical_week",
+   "error": 12.2345
+  },
+  {
+   "station": 3060,
+   "pollutant": "no2",
+   "model": "yesterday",
+   "error": 13.2041
+  },
+  {
+   "station": 3060,
+   "pollutant": "pm10",
+   "model": "chronos",
+   "error": 8.2606
+  },
+  {
+   "station": 3060,
+   "pollutant": "pm10",
+   "model": "chronos_weather",
+   "error": 7.2275
+  },
+  {
+   "station": 3060,
+   "pollutant": "pm10",
+   "model": "trees",
+   "error": 8.0842
+  },
+  {
+   "station": 3060,
+   "pollutant": "pm10",
+   "model": "trees_weather",
+   "error": 7.0211
+  },
+  {
+   "station": 3060,
+   "pollutant": "pm10",
+   "model": "typical_week",
+   "error": 10.6667
+  },
+  {
+   "station": 3060,
+   "pollutant": "pm10",
+   "model": "yesterday",
+   "error": 10.5585
+  },
+  {
+   "station": 3093,
+   "pollutant": "no2",
+   "model": "chronos",
+   "error": 5.0629
+  },
+  {
+   "station": 3093,
+   "pollutant": "no2",
+   "model": "chronos_weather",
+   "error": 4.3666
+  },
+  {
+   "station": 3093,
+   "pollutant": "no2",
+   "model": "trees",
+   "error": 5.0862
+  },
+  {
+   "station": 3093,
+   "pollutant": "no2",
+   "model": "trees_weather",
+   "error": 3.9635
+  },
+  {
+   "station": 3093,
+   "pollutant": "no2",
+   "model": "typical_week",
+   "error": 5.65
+  },
+  {
+   "station": 3093,
+   "pollutant": "no2",
+   "model": "yesterday",
+   "error": 6.5648
+  },
+  {
+   "station": 3093,
+   "pollutant": "pm10",
+   "model": "chronos",
+   "error": 7.1251
+  },
+  {
+   "station": 3093,
+   "pollutant": "pm10",
+   "model": "chronos_weather",
+   "error": 6.6313
+  },
+  {
+   "station": 3093,
+   "pollutant": "pm10",
+   "model": "trees",
+   "error": 7.2888
+  },
+  {
+   "station": 3093,
+   "pollutant": "pm10",
+   "model": "trees_weather",
+   "error": 6.3818
+  },
+  {
+   "station": 3093,
+   "pollutant": "pm10",
+   "model": "typical_week",
+   "error": 9.1812
+  },
+  {
+   "station": 3093,
+   "pollutant": "pm10",
+   "model": "yesterday",
+   "error": 9.5103
+  },
+  {
+   "station": 3093,
+   "pollutant": "pm25",
+   "model": "chronos",
+   "error": 4.0872
+  },
+  {
+   "station": 3093,
+   "pollutant": "pm25",
+   "model": "chronos_weather",
+   "error": 3.765
+  },
+  {
+   "station": 3093,
+   "pollutant": "pm25",
+   "model": "trees",
+   "error": 4.1944
+  },
+  {
+   "station": 3093,
+   "pollutant": "pm25",
+   "model": "trees_weather",
+   "error": 3.5805
+  },
+  {
+   "station": 3093,
+   "pollutant": "pm25",
+   "model": "typical_week",
+   "error": 5.408
+  },
+  {
+   "station": 3093,
+   "pollutant": "pm25",
+   "model": "yesterday",
+   "error": 5.2724
+  },
+  {
+   "station": 3099,
+   "pollutant": "no2",
+   "model": "chronos",
+   "error": 11.3656
+  },
+  {
+   "station": 3099,
+   "pollutant": "no2",
+   "model": "chronos_weather",
+   "error": 10.137
+  },
+  {
+   "station": 3099,
+   "pollutant": "no2",
+   "model": "trees",
+   "error": 11.1004
+  },
+  {
+   "station": 3099,
+   "pollutant": "no2",
+   "model": "trees_weather",
+   "error": 8.8942
+  },
+  {
+   "station": 3099,
+   "pollutant": "no2",
+   "model": "typical_week",
+   "error": 12.561
+  },
+  {
+   "station": 3099,
+   "pollutant": "no2",
+   "model": "yesterday",
+   "error": 14.6878
+  },
+  {
+   "station": 3099,
+   "pollutant": "pm10",
+   "model": "chronos",
+   "error": 7.7158
+  },
+  {
+   "station": 3099,
+   "pollutant": "pm10",
+   "model": "chronos_weather",
+   "error": 7.3287
+  },
+  {
+   "station": 3099,
+   "pollutant": "pm10",
+   "model": "trees",
+   "error": 7.9211
+  },
+  {
+   "station": 3099,
+   "pollutant": "pm10",
+   "model": "trees_weather",
+   "error": 6.9925
+  },
+  {
+   "station": 3099,
+   "pollutant": "pm10",
+   "model": "typical_week",
+   "error": 9.9962
+  },
+  {
+   "station": 3099,
+   "pollutant": "pm10",
+   "model": "yesterday",
+   "error": 10.4763
+  },
+  {
+   "station": 3099,
+   "pollutant": "pm25",
+   "model": "chronos",
+   "error": 4.5382
+  },
+  {
+   "station": 3099,
+   "pollutant": "pm25",
+   "model": "chronos_weather",
+   "error": 4.2071
+  },
+  {
+   "station": 3099,
+   "pollutant": "pm25",
+   "model": "trees",
+   "error": 4.7019
+  },
+  {
+   "station": 3099,
+   "pollutant": "pm25",
+   "model": "trees_weather",
+   "error": 3.9648
+  },
+  {
+   "station": 3099,
+   "pollutant": "pm25",
+   "model": "typical_week",
+   "error": 6.0325
+  },
+  {
+   "station": 3099,
+   "pollutant": "pm25",
+   "model": "yesterday",
+   "error": 5.9837
+  },
+  {
+   "station": 3147,
+   "pollutant": "no2",
+   "model": "chronos",
+   "error": 7.5329
+  },
+  {
+   "station": 3147,
+   "pollutant": "no2",
+   "model": "chronos_weather",
+   "error": 6.1607
+  },
+  {
+   "station": 3147,
+   "pollutant": "no2",
+   "model": "trees",
+   "error": 7.3854
+  },
+  {
+   "station": 3147,
+   "pollutant": "no2",
+   "model": "trees_weather",
+   "error": 5.8633
+  },
+  {
+   "station": 3147,
+   "pollutant": "no2",
+   "model": "typical_week",
+   "error": 8.7063
+  },
+  {
+   "station": 3147,
+   "pollutant": "no2",
+   "model": "yesterday",
+   "error": 9.7708
+  },
+  {
+   "station": 3147,
+   "pollutant": "pm10",
+   "model": "chronos",
+   "error": 7.3146
+  },
+  {
+   "station": 3147,
+   "pollutant": "pm10",
+   "model": "chronos_weather",
+   "error": 6.5976
+  },
+  {
+   "station": 3147,
+   "pollutant": "pm10",
+   "model": "trees",
+   "error": 7.3958
+  },
+  {
+   "station": 3147,
+   "pollutant": "pm10",
+   "model": "trees_weather",
+   "error": 6.5866
+  },
+  {
+   "station": 3147,
+   "pollutant": "pm10",
+   "model": "typical_week",
+   "error": 9.6618
+  },
+  {
+   "station": 3147,
+   "pollutant": "pm10",
+   "model": "yesterday",
+   "error": 9.7553
+  },
+  {
+   "station": 3147,
+   "pollutant": "pm25",
+   "model": "chronos",
+   "error": 4.7125
+  },
+  {
+   "station": 3147,
+   "pollutant": "pm25",
+   "model": "chronos_weather",
+   "error": 4.153
+  },
+  {
+   "station": 3147,
+   "pollutant": "pm25",
+   "model": "trees",
+   "error": 4.7583
+  },
+  {
+   "station": 3147,
+   "pollutant": "pm25",
+   "model": "trees_weather",
+   "error": 4.098
+  },
+  {
+   "station": 3147,
+   "pollutant": "pm25",
+   "model": "typical_week",
+   "error": 6.3834
+  },
+  {
+   "station": 3147,
+   "pollutant": "pm25",
+   "model": "yesterday",
+   "error": 6.0892
+  },
+  {
+   "station": 4757,
+   "pollutant": "no2",
+   "model": "chronos",
+   "error": 9.446
+  },
+  {
+   "station": 4757,
+   "pollutant": "no2",
+   "model": "chronos_weather",
+   "error": 7.6698
+  },
+  {
+   "station": 4757,
+   "pollutant": "no2",
+   "model": "trees",
+   "error": 9.2357
+  },
+  {
+   "station": 4757,
+   "pollutant": "no2",
+   "model": "trees_weather",
+   "error": 7.1384
+  },
+  {
+   "station": 4757,
+   "pollutant": "no2",
+   "model": "typical_week",
+   "error": 10.9631
+  },
+  {
+   "station": 4757,
+   "pollutant": "no2",
+   "model": "yesterday",
+   "error": 12.2595
+  },
+  {
+   "station": 4757,
+   "pollutant": "pm10",
+   "model": "chronos",
+   "error": 6.5664
+  },
+  {
+   "station": 4757,
+   "pollutant": "pm10",
+   "model": "chronos_weather",
+   "error": 5.6906
+  },
+  {
+   "station": 4757,
+   "pollutant": "pm10",
+   "model": "trees",
+   "error": 6.7191
+  },
+  {
+   "station": 4757,
+   "pollutant": "pm10",
+   "model": "trees_weather",
+   "error": 5.3592
+  },
+  {
+   "station": 4757,
+   "pollutant": "pm10",
+   "model": "typical_week",
+   "error": 9.1578
+  },
+  {
+   "station": 4757,
+   "pollutant": "pm10",
+   "model": "yesterday",
+   "error": 8.7274
+  },
+  {
+   "station": 4757,
+   "pollutant": "pm25",
+   "model": "chronos",
+   "error": 3.3925
+  },
+  {
+   "station": 4757,
+   "pollutant": "pm25",
+   "model": "chronos_weather",
+   "error": 2.9931
+  },
+  {
+   "station": 4757,
+   "pollutant": "pm25",
+   "model": "trees",
+   "error": 3.5749
+  },
+  {
+   "station": 4757,
+   "pollutant": "pm25",
+   "model": "trees_weather",
+   "error": 2.8584
+  },
+  {
+   "station": 4757,
+   "pollutant": "pm25",
+   "model": "typical_week",
+   "error": 5.0756
+  },
+  {
+   "station": 4757,
+   "pollutant": "pm25",
+   "model": "yesterday",
+   "error": 4.508
+  },
+  {
+   "station": 4758,
+   "pollutant": "no2",
+   "model": "chronos",
+   "error": 7.5539
+  },
+  {
+   "station": 4758,
+   "pollutant": "no2",
+   "model": "chronos_weather",
+   "error": 6.4591
+  },
+  {
+   "station": 4758,
+   "pollutant": "no2",
+   "model": "trees",
+   "error": 7.5793
+  },
+  {
+   "station": 4758,
+   "pollutant": "no2",
+   "model": "trees_weather",
+   "error": 5.8403
+  },
+  {
+   "station": 4758,
+   "pollutant": "no2",
+   "model": "typical_week",
+   "error": 8.2369
+  },
+  {
+   "station": 4758,
+   "pollutant": "no2",
+   "model": "yesterday",
+   "error": 9.8411
+  },
+  {
+   "station": 4758,
+   "pollutant": "pm10",
+   "model": "chronos",
+   "error": 5.0832
+  },
+  {
+   "station": 4758,
+   "pollutant": "pm10",
+   "model": "chronos_weather",
+   "error": 4.7021
+  },
+  {
+   "station": 4758,
+   "pollutant": "pm10",
+   "model": "trees",
+   "error": 5.3411
+  },
+  {
+   "station": 4758,
+   "pollutant": "pm10",
+   "model": "trees_weather",
+   "error": 4.5121
+  },
+  {
+   "station": 4758,
+   "pollutant": "pm10",
+   "model": "typical_week",
+   "error": 7.136
+  },
+  {
+   "station": 4758,
+   "pollutant": "pm10",
+   "model": "yesterday",
+   "error": 6.9488
+  },
+  {
+   "station": 4758,
+   "pollutant": "pm25",
+   "model": "chronos",
+   "error": 3.2203
+  },
+  {
+   "station": 4758,
+   "pollutant": "pm25",
+   "model": "chronos_weather",
+   "error": 2.9677
+  },
+  {
+   "station": 4758,
+   "pollutant": "pm25",
+   "model": "trees",
+   "error": 3.4586
+  },
+  {
+   "station": 4758,
+   "pollutant": "pm25",
+   "model": "trees_weather",
+   "error": 2.8923
+  },
+  {
+   "station": 4758,
+   "pollutant": "pm25",
+   "model": "typical_week",
+   "error": 4.7564
+  },
+  {
+   "station": 4758,
+   "pollutant": "pm25",
+   "model": "yesterday",
+   "error": 4.3545
+  },
+  {
+   "station": 4761,
+   "pollutant": "no2",
+   "model": "chronos",
+   "error": 6.5431
+  },
+  {
+   "station": 4761,
+   "pollutant": "no2",
+   "model": "chronos_weather",
+   "error": 5.877
+  },
+  {
+   "station": 4761,
+   "pollutant": "no2",
+   "model": "trees",
+   "error": 6.5066
+  },
+  {
+   "station": 4761,
+   "pollutant": "no2",
+   "model": "trees_weather",
+   "error": 5.2465
+  },
+  {
+   "station": 4761,
+   "pollutant": "no2",
+   "model": "typical_week",
+   "error": 7.6396
+  },
+  {
+   "station": 4761,
+   "pollutant": "no2",
+   "model": "yesterday",
+   "error": 9.0553
+  },
+  {
+   "station": 4761,
+   "pollutant": "pm10",
+   "model": "chronos",
+   "error": 5.215
+  },
+  {
+   "station": 4761,
+   "pollutant": "pm10",
+   "model": "chronos_weather",
+   "error": 4.882
+  },
+  {
+   "station": 4761,
+   "pollutant": "pm10",
+   "model": "trees",
+   "error": 5.3137
+  },
+  {
+   "station": 4761,
+   "pollutant": "pm10",
+   "model": "trees_weather",
+   "error": 4.7879
+  },
+  {
+   "station": 4761,
+   "pollutant": "pm10",
+   "model": "typical_week",
+   "error": 7.3339
+  },
+  {
+   "station": 4761,
+   "pollutant": "pm10",
+   "model": "yesterday",
+   "error": 7.0938
+  },
+  {
+   "station": 4761,
+   "pollutant": "pm25",
+   "model": "chronos",
+   "error": 3.8123
+  },
+  {
+   "station": 4761,
+   "pollutant": "pm25",
+   "model": "chronos_weather",
+   "error": 3.5473
+  },
+  {
+   "station": 4761,
+   "pollutant": "pm25",
+   "model": "trees",
+   "error": 4.0519
+  },
+  {
+   "station": 4761,
+   "pollutant": "pm25",
+   "model": "trees_weather",
+   "error": 3.4543
+  },
+  {
+   "station": 4761,
+   "pollutant": "pm25",
+   "model": "typical_week",
+   "error": 5.5687
+  },
+  {
+   "station": 4761,
+   "pollutant": "pm25",
+   "model": "yesterday",
+   "error": 5.0984
+  },
+  {
+   "station": 4767,
+   "pollutant": "no2",
+   "model": "chronos",
+   "error": 8.389
+  },
+  {
+   "station": 4767,
+   "pollutant": "no2",
+   "model": "chronos_weather",
+   "error": 7.3324
+  },
+  {
+   "station": 4767,
+   "pollutant": "no2",
+   "model": "trees",
+   "error": 8.1847
+  },
+  {
+   "station": 4767,
+   "pollutant": "no2",
+   "model": "trees_weather",
+   "error": 6.1049
+  },
+  {
+   "station": 4767,
+   "pollutant": "no2",
+   "model": "typical_week",
+   "error": 9.7231
+  },
+  {
+   "station": 4767,
+   "pollutant": "no2",
+   "model": "yesterday",
+   "error": 11.2397
+  },
+  {
+   "station": 4767,
+   "pollutant": "pm10",
+   "model": "chronos",
+   "error": 7.6735
+  },
+  {
+   "station": 4767,
+   "pollutant": "pm10",
+   "model": "chronos_weather",
+   "error": 7.1992
+  },
+  {
+   "station": 4767,
+   "pollutant": "pm10",
+   "model": "trees",
+   "error": 7.7741
+  },
+  {
+   "station": 4767,
+   "pollutant": "pm10",
+   "model": "trees_weather",
+   "error": 6.8143
+  },
+  {
+   "station": 4767,
+   "pollutant": "pm10",
+   "model": "typical_week",
+   "error": 10.2319
+  },
+  {
+   "station": 4767,
+   "pollutant": "pm10",
+   "model": "yesterday",
+   "error": 10.6438
+  },
+  {
+   "station": 4767,
+   "pollutant": "pm25",
+   "model": "chronos",
+   "error": 4.9592
+  },
+  {
+   "station": 4767,
+   "pollutant": "pm25",
+   "model": "chronos_weather",
+   "error": 4.717
+  },
+  {
+   "station": 4767,
+   "pollutant": "pm25",
+   "model": "trees",
+   "error": 5.0892
+  },
+  {
+   "station": 4767,
+   "pollutant": "pm25",
+   "model": "trees_weather",
+   "error": 4.4044
+  },
+  {
+   "station": 4767,
+   "pollutant": "pm25",
+   "model": "typical_week",
+   "error": 6.8048
+  },
+  {
+   "station": 4767,
+   "pollutant": "pm25",
+   "model": "yesterday",
+   "error": 6.7597
+  }
+ ],
+ "month": [
+  {
+   "month": 1,
+   "model": "chronos",
+   "error": 9.1111
+  },
+  {
+   "month": 1,
+   "model": "chronos_weather",
+   "error": 8.2531
+  },
+  {
+   "month": 1,
+   "model": "trees",
+   "error": 9.7947
+  },
+  {
+   "month": 1,
+   "model": "trees_weather",
+   "error": 7.7992
+  },
+  {
+   "month": 1,
+   "model": "typical_week",
+   "error": 12.7361
+  },
+  {
+   "month": 1,
+   "model": "yesterday",
+   "error": 12.4996
+  },
+  {
+   "month": 2,
+   "model": "chronos",
+   "error": 7.4495
+  },
+  {
+   "month": 2,
+   "model": "chronos_weather",
+   "error": 6.8492
+  },
+  {
+   "month": 2,
+   "model": "trees",
+   "error": 7.4927
+  },
+  {
+   "month": 2,
+   "model": "trees_weather",
+   "error": 6.2424
+  },
+  {
+   "month": 2,
+   "model": "typical_week",
+   "error": 9.1755
+  },
+  {
+   "month": 2,
+   "model": "yesterday",
+   "error": 9.9361
+  },
+  {
+   "month": 3,
+   "model": "chronos",
+   "error": 8.7935
+  },
+  {
+   "month": 3,
+   "model": "chronos_weather",
+   "error": 7.5568
+  },
+  {
+   "month": 3,
+   "model": "trees",
+   "error": 8.642
+  },
+  {
+   "month": 3,
+   "model": "trees_weather",
+   "error": 7.0809
+  },
+  {
+   "month": 3,
+   "model": "typical_week",
+   "error": 12.9708
+  },
+  {
+   "month": 3,
+   "model": "yesterday",
+   "error": 11.6329
+  },
+  {
+   "month": 4,
+   "model": "chronos",
+   "error": 6.1759
+  },
+  {
+   "month": 4,
+   "model": "chronos_weather",
+   "error": 5.4388
+  },
+  {
+   "month": 4,
+   "model": "trees",
+   "error": 5.9471
+  },
+  {
+   "month": 4,
+   "model": "trees_weather",
+   "error": 4.8956
+  },
+  {
+   "month": 4,
+   "model": "typical_week",
+   "error": 6.7725
+  },
+  {
+   "month": 4,
+   "model": "yesterday",
+   "error": 7.8093
+  },
+  {
+   "month": 5,
+   "model": "chronos",
+   "error": 5.418
+  },
+  {
+   "month": 5,
+   "model": "chronos_weather",
+   "error": 4.9126
+  },
+  {
+   "month": 5,
+   "model": "trees",
+   "error": 5.219
+  },
+  {
+   "month": 5,
+   "model": "trees_weather",
+   "error": 4.4645
+  },
+  {
+   "month": 5,
+   "model": "typical_week",
+   "error": 5.9177
+  },
+  {
+   "month": 5,
+   "model": "yesterday",
+   "error": 6.8162
+  },
+  {
+   "month": 6,
+   "model": "chronos",
+   "error": 5.5236
+  },
+  {
+   "month": 6,
+   "model": "chronos_weather",
+   "error": 4.9505
+  },
+  {
+   "month": 6,
+   "model": "trees",
+   "error": 5.5508
+  },
+  {
+   "month": 6,
+   "model": "trees_weather",
+   "error": 4.7298
+  },
+  {
+   "month": 6,
+   "model": "typical_week",
+   "error": 6.7058
+  },
+  {
+   "month": 6,
+   "model": "yesterday",
+   "error": 7.2514
+  },
+  {
+   "month": 7,
+   "model": "chronos",
+   "error": 4.8844
+  },
+  {
+   "month": 7,
+   "model": "chronos_weather",
+   "error": 4.3904
+  },
+  {
+   "month": 7,
+   "model": "trees",
+   "error": 4.9775
+  },
+  {
+   "month": 7,
+   "model": "trees_weather",
+   "error": 4.3306
+  },
+  {
+   "month": 7,
+   "model": "typical_week",
+   "error": 6.0604
+  },
+  {
+   "month": 7,
+   "model": "yesterday",
+   "error": 6.4603
+  },
+  {
+   "month": 8,
+   "model": "chronos",
+   "error": 5.2247
+  },
+  {
+   "month": 8,
+   "model": "chronos_weather",
+   "error": 4.5858
+  },
+  {
+   "month": 8,
+   "model": "trees",
+   "error": 5.3928
+  },
+  {
+   "month": 8,
+   "model": "trees_weather",
+   "error": 4.5756
+  },
+  {
+   "month": 8,
+   "model": "typical_week",
+   "error": 6.6809
+  },
+  {
+   "month": 8,
+   "model": "yesterday",
+   "error": 7.6157
+  },
+  {
+   "month": 9,
+   "model": "chronos",
+   "error": 5.9163
+  },
+  {
+   "month": 9,
+   "model": "chronos_weather",
+   "error": 5.1776
+  },
+  {
+   "month": 9,
+   "model": "trees",
+   "error": 5.8415
+  },
+  {
+   "month": 9,
+   "model": "trees_weather",
+   "error": 4.8742
+  },
+  {
+   "month": 9,
+   "model": "typical_week",
+   "error": 6.358
+  },
+  {
+   "month": 9,
+   "model": "yesterday",
+   "error": 7.6591
+  },
+  {
+   "month": 10,
+   "model": "chronos",
+   "error": 6.025
+  },
+  {
+   "month": 10,
+   "model": "chronos_weather",
+   "error": 5.1831
+  },
+  {
+   "month": 10,
+   "model": "trees",
+   "error": 6.1651
+  },
+  {
+   "month": 10,
+   "model": "trees_weather",
+   "error": 4.7807
+  },
+  {
+   "month": 10,
+   "model": "typical_week",
+   "error": 7.9485
+  },
+  {
+   "month": 10,
+   "model": "yesterday",
+   "error": 8.1744
+  },
+  {
+   "month": 11,
+   "model": "chronos",
+   "error": 6.3498
+  },
+  {
+   "month": 11,
+   "model": "chronos_weather",
+   "error": 5.2555
+  },
+  {
+   "month": 11,
+   "model": "trees",
+   "error": 6.218
+  },
+  {
+   "month": 11,
+   "model": "trees_weather",
+   "error": 4.8034
+  },
+  {
+   "month": 11,
+   "model": "typical_week",
+   "error": 7.872
+  },
+  {
+   "month": 11,
+   "model": "yesterday",
+   "error": 7.9716
+  }
+ ],
+ "warnings": {
+  "chronos": {
+   "bad": 246,
+   "warned": 116,
+   "caught": 81,
+   "warned_cautious": 991,
+   "caught_cautious": 223
+  },
+  "chronos_weather": {
+   "bad": 246,
+   "warned": 119,
+   "caught": 84,
+   "warned_cautious": 898,
+   "caught_cautious": 225
+  },
+  "trees": {
+   "bad": 246,
+   "warned": 75,
+   "caught": 55,
+   "warned_cautious": 822,
+   "caught_cautious": 215
+  },
+  "trees_weather": {
+   "bad": 246,
+   "warned": 108,
+   "caught": 82,
+   "warned_cautious": 707,
+   "caught_cautious": 219
+  },
+  "typical_week": {
+   "bad": 246,
+   "warned": 145,
+   "caught": 53,
+   "warned_cautious": 0,
+   "caught_cautious": 0
+  },
+  "yesterday": {
+   "bad": 246,
+   "warned": 241,
+   "caught": 115,
+   "warned_cautious": 0,
+   "caught_cautious": 0
+  }
+ },
+ "differences": [
+  {
+   "better": "trees_weather",
+   "than": "yesterday",
+   "by": 3.2252734029034618,
+   "low": 2.8779315931769944,
+   "high": 3.5965274872250967
+  },
+  {
+   "better": "trees_weather",
+   "than": "trees",
+   "by": 1.1503961654600998,
+   "low": 0.9797637408916765,
+   "high": 1.3365169255014653
+  },
+  {
+   "better": "chronos_weather",
+   "than": "chronos",
+   "by": 0.750745179348454,
+   "low": 0.6430822723995243,
+   "high": 0.8586838010897477
+  },
+  {
+   "better": "trees_weather",
+   "than": "chronos_weather",
+   "by": 0.3639795485322243,
+   "low": 0.24801023759779292,
+   "high": 0.4714516625023624
+  },
+  {
+   "better": "chronos",
+   "than": "trees",
+   "by": 0.035671399974488815,
+   "low": -0.09770927364166695,
+   "high": 0.2189559487501489
+  }
+ ]
+}
