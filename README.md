@@ -4,7 +4,7 @@ Which German air quality stations would break the EU's 2030 limits, and how well
 
 ![A map of Germany with 321 calm blue dots under today's NO₂ limit of 40. When the sign switches to the 2030 limit of 20, 66 dots turn orange. Then a forecast for a road in Munich is compared with what was measured.](docs/luft.gif)
 
-Open the page on your own machine:
+**[Open the live page](https://codervedu.github.io/Luft-2030/)**, or run it on your own machine:
 
 ```bash
 python -m http.server 8000 -d docs    # then open http://localhost:8000
